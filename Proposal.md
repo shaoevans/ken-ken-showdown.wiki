@@ -26,7 +26,8 @@ Cubing algorithm teacher
 
 ## Wireframe
 
-![](https://whimsical.com/AiWo5y1Xp3xCb3aToMahvA)
+[Link to wire frame](https://whimsical.com/AiWo5y1Xp3xCb3aToMahvA)
+![](blob:https://whimsical.com/11e67650-66c0-4638-a1d3-dcefdaadfb83)
 
 ## Architectures and Technologies
 
